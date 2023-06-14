@@ -21,3 +21,5 @@ Now you are able to modify the system and test new packages install in the image
 you can also use the readonly system using:
 casa-dev-5.0-8-writableimage/bin/bv bash
 
+# 6. Create .sif file from writable image
+singularity build casa-dev-5.0-8.sif casa-dev-5.0-8-writableimage/
